@@ -1,9 +1,9 @@
 {
   "channel": "stable",
-  "version": "1.0.112",
+  "version": "1.0.116",
   "platforms": {
-    "linux-aarch64": "sha256-nG309l8nmJKYJgtSvCBkBEcrK4eLgDzwlBFfusB7nSc=",
-    "linux-x86_64": "sha256-zq/RHjn5emCLf/RnvHgwpPIQKuXKJGVEXwMsEuIjMUU=",
-    "macos-aarch64": "sha256-rFicWURyLwmXMeVObo7ROWTIeoREDvyX/npzEFwE29A="
+    "linux-aarch64": "sha256-psotDZNXm08DUDfnkeDCB5kppMkFzmGm/gN86CY28Hw=",
+    "linux-x86_64": "sha256-lrfUNtdAXri02lrV/Z+XyQC41jF1aCqkHbEZpewcKcA=",
+    "macos-aarch64": "sha256-+aYbsoDU+ZlQVZhv8x1/gC/Uh31l/UCC4SqYyH1uCA8="
   }
 }
